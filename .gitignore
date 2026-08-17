@@ -1,0 +1,17 @@
+# Local secrets
+.env
+**/.env
+*.env.local
+
+# macOS / editor files
+.DS_Store
+.~lock*
+*.tmp
+*.swp
+*.swo
+
+# Runtime data and diagnostics
+*.log
+*.db
+__pycache__/
+*.py[cod]
